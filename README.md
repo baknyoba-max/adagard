@@ -1,0 +1,2 @@
+# adagard
+adguard dns liat
